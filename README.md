@@ -1,14 +1,21 @@
-# Hi, I'm Engjell Metaj 👋
+# Engjell Metaj
 
-I'm a Software Engineer at 42 Vienna with a passion for coding.
+![Self-hosting, local AI and web development](assets/profile-banner.svg)
 
-- 🔭 I’m currently working on the 42 Common Core.
-- 🌱 I’m currently learning C/C++ and a little bit Python.
-- 💬 Ask me about how to fail a project.
-- 📫 How to reach me: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/engjell-metaj-543156248/)
-- ⚡ Fun fact: anything I associate with fun may be offensive to someone.
+I build websites, run my own infrastructure, and test what AI models can do on a Mac. I’m drawn to the practical work that makes software useful after the first demo.
 
-![emetaj's GitHub stats](https://github-readme-stats.vercel.app/api?username=emetaj&show_icons=true&theme=radical)
+## What I work on
 
+| Area | What that looks like |
+| :--- | :--- |
+| **Homelab** | I run services with Proxmox, Docker, and TrueNAS. I set up private access, check that backups actually restore, and document changes so I can pick up where I left off. |
+| **Local AI** | I run models on Apple Silicon and compare how they handle real coding tasks. I’m interested in how memory use, speed, and the quality of the result change across setups. |
+| **Web development** | I build and maintain websites for small businesses. I work on both the public site and the everyday workflows behind it, including booking and calendar integration. |
 
-![Visitors](https://visitor-badge.glitch.me/badge?page_id=emetaj.emetaj)
+## How I work
+
+I like keeping changes reproducible and checking them where they actually run. For a homelab service, that might mean trying a restore. For a website, it means walking through the same flow a customer or owner uses.
+
+## Earlier work
+
+My [42 Vienna Common Core projects](https://github.com/emetaj/42cursus) are a record of where I started with systems programming and project-based learning.
