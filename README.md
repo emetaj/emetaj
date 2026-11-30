@@ -1,21 +1,23 @@
+![Engjell Metaj · Self-hosting, local AI and web development](assets/profile-banner.svg)
+
 # Engjell Metaj
 
-![Self-hosting, local AI and web development](assets/profile-banner.svg)
+I build and operate production websites, run self-hosted infrastructure, and evaluate local AI for software development. My work spans the customer-facing feature and what keeps it running: integrations, deployments, access controls, and recovery.
 
-I build websites, run my own infrastructure, and test what AI models can do on a Mac. I’m drawn to the practical work that makes software useful after the first demo.
+## Selected work
 
-## What I work on
+### Booking & calendar workflows
 
-| Area | What that looks like |
-| :--- | :--- |
-| **Homelab** | I run services with Proxmox, Docker, and TrueNAS. I set up private access, check that backups actually restore, and document changes so I can pick up where I left off. |
-| **Local AI** | I run models on Apple Silicon and compare how they handle real coding tasks. I’m interested in how memory use, speed, and the quality of the result change across setups. |
-| **Web development** | I build and maintain websites for small businesses. I work on both the public site and the everyday workflows behind it, including booking and calendar integration. |
+Built and shipped booking workflows for a small business. Online and in-person appointments feed into a protected calendar for the owner, so both booking channels fit into the same day-to-day workflow.
 
-## How I work
+### Self-hosted infrastructure & recovery
 
-I like keeping changes reproducible and checking them where they actually run. For a homelab service, that might mean trying a restore. For a website, it means walking through the same flow a customer or owner uses.
+Operate services on Proxmox, Docker, and TrueNAS. I’ve hardened remote access, staged service migrations with a rollback path, and validated a Nextcloud database restore in isolation.
 
-## Earlier work
+### Local AI on Apple Silicon
 
-My [42 Vienna Common Core projects](https://github.com/emetaj/42cursus) are a record of where I started with systems programming and project-based learning.
+Set up and run local model workflows for coding and image generation. I test models on real development tasks and look at whether the results hold up in the repo, alongside practical limits like memory use and runtime compatibility.
+
+---
+
+Earlier work · [42 Vienna Common Core projects](https://github.com/emetaj/42cursus)
